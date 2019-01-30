@@ -20,7 +20,7 @@ There are many existing solutions on the same idea and there are many companies 
 The machines are as follow :
 1)	Rotary Trimmers:
 
-![Fig.1.1 [1]](![1](https://user-images.githubusercontent.com/46965295/51988587-086f8c80-24cb-11e9-9897-9cfc184b6f5c.jpg))
+
 
 Rotary Trimmers use a round cutting blade, which slides along a rail. Rotary trimmers are preferred by graphic designers and photographers because they provide a very clean, accurate cut. Rotary trimmers work well for paper, photographs, and other materials. The rotary trimmer blades are able to cut in either direction, and are known for being incredibly accurate. The cutter base almost always has a grid with measurements, to help you achieve the perfect cut. Sometimes rotary trimming machines also have blades that can be changed out to achieve cutting, perforating, scoring, and more.
 
