@@ -36,3 +36,44 @@ Guillotine Cutters are used to cut through thicker stacks of paper, up to about 
 ![Fig.1.3 [1]](https://www.binding101.com/media/magpleasure/mpblog/upload/1/8/18df31ff1c5c501270920e8a7be590d7.jpg)
 
 Stack cutters are used to cut through very thick stacks of paper. Stack paper cutters generally have a guide and a ruler to help you achieve the desired cut. In addition, they have a clamp that holds the paper down to prevent movement and tearing. Depending on the model, you can cut up to about a 3" thick stack of paper. One thing to note, however, is that stack cutters are still a manual machine that requires you to pull the handle to cut (electric stack cutters are below). Stack cutting tools are ideal for businesses, schools, and other organizations that must cut a lot of paper.
+
+4)	Electric Paper Cutters:
+
+![](https://www.binding101.com/media/magpleasure/mpblog/upload/0/6/063a992731f06e7dbbee066133542e43.jpg)
+
+Electric Paper Cutters are the most efficient way to precisely cut very thick stacks of paper up to 4" quickly and easily. Electric paper cutters are heavy duty cutting machines and are ideal for high volume or industrial situations. They allow a user to power through stacks of paper without any effort, as they are controlled by a button or a foot pedal. Most electric paper cutters feature true two-hand operation for maximum safety and an optical cutting line for accuracy. These features combined with a ton of other safety features will ensure your users are kept protected. Fully automatic paper cutters and semi-automatic paper cutters are available. Whether your market is quick-print, copy shop, in-plant, offset, or on-demand, We have the ideal electric cutter for your needs.
+
+5)	Foam Board Cutters:
+
+![](https://www.binding101.com/media/magpleasure/mpblog/upload/5/8/586a9991c71e094e8f4af10d6fa2adc4.jpg)
+
+Foam Board Cutters are essential for every graphics studio and sign making workshop. They are designed to cut all the sheet materials used in the modern graphics industry, including paper, laminate, and several different kinds of graphic boards. These graphic board cutters have a larger cutting space than rotary trimmers or stack cutters, and are therefore quite a bit longer to handle even large foam boards. Most of them can also cut a variety of other materials, like mat boards, PVC, and even glass. All foam board cutters can be purchased with a stand, or mounted onto a work surface.
+
+### The components and sub-components used to fabricate the model are:
+1) Geneva wheel
+2) Sprocket
+3) Roller chain
+4) Paper cutter or blade 
+5) Paper roller shaft
+6) Motor
+7) Power supply
+
+Let us see one by one,
+
+1)	**Geneva wheel**
+Four Slot driven wheel, we are using thus its advances by one step of 900 for each rotation of the drive wheel. Hence the intermittent motion is achieved for ¼ of the 3600. A mechanism that translates a continuous rotation into an intermittent rotary motion, using an intermittent gear where the drive wheel has a pin that reaches into a slot of the driven wheel and thereby advances it by one step, and having a raised circular blocking disc that locks the driven wheel in position between steps.
+
+![](https://nptel.ac.in/courses/112103174/module4/lec5/images/3.png)
+
+2)	**Sprocket**
+A sprocket is a profiled wheel with teeth, cogs, or even sprockets that mesh with a chain. The sprocket are used for the power transmission between two shafts through the roller chain. A sprocket is a profiled wheel with teeth that meshes with a chain, track or other perforated or indented material. It is distinguished from a gear in that sprockets are never meshed together directly, and differs from a pulley in that sprockets have teeth and pulleys are smooth. Sprockets are used in bicycles, motorcycles, cars, tracked vehicles, and other machinery either to transmit rotary motion between two shafts where gears are unsuitable or to impart linear motion to a track.
+
+![](https://5.imimg.com/data5/DC/XX/MY-9306851/roller-chain-sprocket-500x500.png)
+
+3)	 **Roller chain**
+A roller chain is the type of chain driven most commonly used for transmission of mechanism power between two sprockets. It consist of a series of short cylindrical rollers held together by side links. It is driven by a toothed wheel called a sprocket.
+
+https://cdn3.volusion.com/wvnaz.vwptm/v/vspfiles/photos/GDP-40SS-10FT-2T.jpg?1462710056
+
+
+
