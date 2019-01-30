@@ -1,10 +1,5 @@
+# _Gathering pertinent information_.
 # PAPER CUTTING MACHINE
-## Team Number-8
-## Team Members :
-1) Ajay Bagodi
-2) Akhilesh Vardhman
-3) Raghavendra Burali
-4) Rajeshwari Hiremath
 ### Need Statement :
 A startup industry in KLE Tech park is interested in showcasing a miniature version of their new sheet metal punching / cutting machine. The miniature machine will cut paper instead of sheet  metal to show the working of the machine.
 ### Introduction :
