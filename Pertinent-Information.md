@@ -73,7 +73,7 @@ A sprocket is a profiled wheel with teeth, cogs, or even sprockets that mesh wit
 3)	 **Roller chain**
 A roller chain is the type of chain driven most commonly used for transmission of mechanism power between two sprockets. It consist of a series of short cylindrical rollers held together by side links. It is driven by a toothed wheel called a sprocket.
 
-https://cdn3.volusion.com/wvnaz.vwptm/v/vspfiles/photos/GDP-40SS-10FT-2T.jpg?1462710056
+
 
 
 
