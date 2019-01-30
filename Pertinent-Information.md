@@ -130,4 +130,19 @@ Table 2.
 |7.|Power supply||
 ||TOTAL||
 
+### Related links :
+[1] https://www.binding101.com/resource-center/kinds-of-paper-cutters
+
+[2] https://nptel.ac.in/courses/112103174/module4/lec5/2.html
+
+[3] https://www.indiamart.com/proddetail/roller-chain-sprocket-7020308573.html
+
+[4] https://www.usarollerchain.com/40-stainless-steel-roller-chain-p/gdp-40ss-10ft.htm
+
+[5] http://blog.misumiusa.com/548/
+
+[6] https://www.banggood.in/450-500mW-Violet-Laser-Module-With-Holder-For-Mini-Engraving-Machine-p-958363.html?cur_warehouse=CN
+
+[7] https://www.sparkfun.com/products/13656
+
 
