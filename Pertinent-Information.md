@@ -93,8 +93,17 @@ In any electric motor, operation is based on simple electromagnetism. A current-
 7)	**Power supply** :
 The ac voltage, typically 220V, is connected to a transformer, which steps that ac voltage down to the level of the desired dc output. A diode rectifier then provides a full-wave rectified voltage that is initially filtered by a simple capacitor filter to produce a dc voltage. This resulting dc voltage usually has some ripple or ac voltage variation.A regulator circuit removes the ripples and also remains the same dc value even if the input dc voltage varies, or the load connected to the output dc voltage changes. This voltage regulation is usually obtained using one of the popular voltage regulator IC units.
 
+### Components and their mechanism/principle :
 
-
+|Sl.No|Components used|Mechanism or working principle|
+|:----|---------------|------------------------------|
+|1.|Geneva wheel|The geneva mechanism translates a continuous rotation into an intermittent rotary motion.|
+|2.|Sprocket|A sprocket is a toothed wheel that fits onto a shaft.|
+|3.|Roller chain|Roller chain is used to connect two sprocket together and transfer torque.|
+|4.|Blade|The sharp edge blades either in round shape or rectangle shape trimms the paper with precision.|
+|5.|Paper roller shaft|It transmits power from one part to another.|
+|6.|Motor|It converts electrical energy into mechanical energy.|
+|7.|Power supply|It supplies electrical power to an electrial load.|
 
 
 
