@@ -64,19 +64,19 @@ Foam Board Cutters are essential for every graphics studio and sign making works
 
 Let us see one by one,
 
-1)	**Geneva wheel**
+1)	**Geneva wheel** :
 Four Slot driven wheel, we are using thus its advances by one step of 900 for each rotation of the drive wheel. Hence the intermittent motion is achieved for ¼ of the 3600. A mechanism that translates a continuous rotation into an intermittent rotary motion, using an intermittent gear where the drive wheel has a pin that reaches into a slot of the driven wheel and thereby advances it by one step, and having a raised circular blocking disc that locks the driven wheel in position between steps.
 
 ![](https://nptel.ac.in/courses/112103174/module4/lec5/images/3.png)
 Fig.2.1 [2]
 
-2)	**Sprocket**
+2)	**Sprocket** :
 A sprocket is a profiled wheel with teeth, cogs, or even sprockets that mesh with a chain. The sprocket are used for the power transmission between two shafts through the roller chain. A sprocket is a profiled wheel with teeth that meshes with a chain, track or other perforated or indented material. It is distinguished from a gear in that sprockets are never meshed together directly, and differs from a pulley in that sprockets have teeth and pulleys are smooth. Sprockets are used in bicycles, motorcycles, cars, tracked vehicles, and other machinery either to transmit rotary motion between two shafts where gears are unsuitable or to impart linear motion to a track.
 
 ![](https://5.imimg.com/data5/DC/XX/MY-9306851/roller-chain-sprocket-500x500.png)
 Fig.2.2 [3]
 
-3)	 **Roller chain**
+3)	 **Roller chain** :
 A roller chain is the type of chain driven most commonly used for transmission of mechanism power between two sprockets. It consist of a series of short cylindrical rollers held together by side links. It is driven by a toothed wheel called a sprocket.
 
 ![2](https://user-images.githubusercontent.com/46986601/51990942-09ef8380-24d0-11e9-9b5e-1b2ae4f86333.jpg)
@@ -108,14 +108,26 @@ Table 1.
 
 |Sl.No|Components used|Mechanism or working principle|
 |:----|---------------|------------------------------|
-|1.|Geneva wheel|The geneva mechanism translates a continuous rotation into an intermittent rotary motion.|
+|1.|Geneva wheel|The Geneva mechanism translates a continuous rotation into an intermittent rotary motion.|
 |2.|Sprocket|A sprocket is a toothed wheel that fits onto a shaft.|
 |3.|Roller chain|Roller chain is used to connect two sprocket together and transfer torque.|
-|4.|Blade|The sharp edge blades either in round shape or rectangle shape trimms the paper with precision.|
+|4.|Blade|The sharp edge blades either in round shape or rectangle shape trims the paper with precision.|
 |5.|Paper roller shaft|It transmits power from one part to another.|
 |6.|Motor|It converts electrical energy into mechanical energy.|
-|7.|Power supply|It supplies electrical power to an electrial load.|
+|7.|Power supply|It supplies electrical power to an electrical load.|
 
+### Cost estimation for the existing solution :
+Table 2.
 
+|Sl.No|Components list|cost|
+|:----|---------------|----|
+|1.|Geneva wheel||
+|2.|Sprocket||
+|3.|Roller chain||
+|4.|Blade||
+|5.|Paper roller shaft||
+|6.|Motor||
+|7.|Power supply||
+||TOTAL||
 
 
