@@ -47,5 +47,7 @@ PAIR WISE-COMPARISON CHART(PCC)
 |User-friendly|0|0|****|0|
 
 _Based on the information gathered through interactions with clients, survey and completing the above phases, the problem definition is formulated as_
-Problem definition version 1.1 Design a paper cutting machine which is safe to use, must be affordable and user-friendly and should also cut more papers in less time (more efficiency).  
+
+**Problem definition version 1.1**  
+`Design a paper cutting machine which is safe to use, must be affordable and user-friendly and should also cut more papers in less time (more efficiency).`  
 
