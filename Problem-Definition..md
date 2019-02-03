@@ -34,3 +34,13 @@
 * Machine must be made safe.(no sharp edges)
 * Machine must be affordable.(Less initial cost, low maintenance)
 * Machine should be use friendly.(easy to use)
+
+1.2 prioritize the identified design objectives
+
+PAIR WISE-COMPARISON CHART(PCC)
+
+|GOALS|safety|Cost-efficient|User friendly|score|
+|:----|------|--------------|-------------|-----|
+|Safety|****|1|1|2|
+|affordable|0|****|1|1|
+|User-friendly|0|0|****|0|
