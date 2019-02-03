@@ -34,8 +34,9 @@
 * Machine must be made safe.(no sharp edges)
 * Machine must be affordable.(Less initial cost, low maintenance)
 * Machine should be use friendly.(easy to use)
+* Machine should consume less time.
 
-1.2 prioritize the identified design objectives
+## 1.2 Prioritize the identified design objectives
 
 PAIR WISE-COMPARISON CHART(PCC)
 
@@ -44,3 +45,7 @@ PAIR WISE-COMPARISON CHART(PCC)
 |Safety|****|1|1|2|
 |affordable|0|****|1|1|
 |User-friendly|0|0|****|0|
+
+_Based on the information gathered through interactions with clients, survey and completing the above phases, the problem definition is formulated as_
+Problem definition version 1.1 Design a paper cutting machine which is safe to use, must be affordable and user-friendly and should also cut more papers in less time (more efficiency).  
+
