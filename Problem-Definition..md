@@ -24,7 +24,7 @@
 ## Basic research and Literature survey : 
 |observations and from Lit.survey|requirements|
 |:-------------------------------|------------|
-||machines total weight should not exceed 5kg|
-||machine should be able to cut papers with design|
-||cost of the machine should lie within rs 4000 to 5000|
-||materials used should not have sharp edges|
+|Based on the weight of other machine and the weight that is considerable|machines total weight should not exceed 5kg|
+|Based on the current trend|machine should be able to cut papers with design|
+|Based on the cost of competing products in the market|cost of the machine should lie within rs 4000 to 5000|
+|people operate the machine|materials used should not have sharp edges|
