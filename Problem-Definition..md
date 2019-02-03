@@ -29,16 +29,9 @@
 |Based on the cost of competing products in the market|Cost of the machine should lie within Rs.4000 to Rs.5000|
 |People operate the machine|Materials used should not have sharp edges|
 
-## 1.1 List of design objectives
+## Prioritize the identified design objectives
 
-* Machine must be made safe.(no sharp edges)
-* Machine must be affordable.(Less initial cost, low maintenance)
-* Machine should be use friendly.(easy to use)
-* Machine should consume less time.
-
-## 1.2 Prioritize the identified design objectives
-
-PAIR WISE-COMPARISON CHART(PCC)
+PAIR WISE-COMPARISON CHART (PCC)
 
 |GOALS|safety|Cost-efficient|User friendly|score|
 |:----|------|--------------|-------------|-----|
@@ -46,8 +39,32 @@ PAIR WISE-COMPARISON CHART(PCC)
 |affordable|0|****|1|1|
 |User-friendly|0|0|****|0|
 
+## 1.1 List of design objectives
+
+* Machine must be made safe.(no sharp edges)
+* Machine must be affordable.(Less initial cost, low maintenance)
+* Machine should be use friendly.(easy to use)
+* Machine should consume less time.
+
 _Based on the information gathered through interactions with clients, survey and completing the above phases, the problem definition is formulated as_
 
 **Problem definition version 1.1**  
 `Design a paper cutting machine which is safe to use, must be affordable and user-friendly and should also cut more papers in less time (more efficiency).`  
 
+## 1.2 List of design Constraints
+
+1. Weight of the machine must be less.
+2. It should cost less than Rs.5000
+3. The machine should be made up of soft materials without any sharp edges.
+
+**Problem definition version 1.2**  
+`Design a paper cutting machine that does not exceeds 5 kg of weight and should cost less than Rs.5000. The machine should be made up of soft materials and must not hold any sharp edges.`
+
+## 1.3 List of design Functions
+
+1. The machine adjusts according to the size the of the paper.
+2. The machine has the ability to punch holes on the paper.
+3. The machine cuts the paper according to the design given.
+
+**Problem Definition version 1.3**   
+`Design a paper cutting machine that creates design with the cut and has the ability to adjust with size of the paper and can also punch holes on the paper.`
