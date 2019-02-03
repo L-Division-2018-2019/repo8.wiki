@@ -1,9 +1,11 @@
 # Case Study
-1. Need Statement : "Paper cutting machine"
-2. Designers : Ajay B, Rajeshwari, Raghavendra B, Akhilesh Vardhman
-3. Client : KLE Tech.
+**1. Need Statement : "Paper cutting machine"**
 
-## Client's interview
+**2. Designers : Ajay B, Rajeshwari, Raghavendra B, Akhilesh Vardhman**
+
+**3. Client : KLE Tech.**
+
+## Client's interview :
 
 |Questions|Answer|O|C|F|
 |:--------|------|-|-|-|
