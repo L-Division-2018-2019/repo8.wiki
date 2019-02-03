@@ -20,3 +20,11 @@
 |How many papers should the machine cut at once?|50-100|:heavy_check_mark:|||
 |Should the machine work on backup power or direct power?|Both|:heavy_check_mark:|||
 |Do you want the machine to be portable or static?|Static|:heavy_check_mark:|||
+
+## Basic research and Literature survey : 
+|observations and from Lit.survey|requirements|
+|:-------------------------------|------------|
+||machines total weight should not exceed 5kg|
+||machine should be able to cut papers with design|
+||cost of the machine should lie within rs 4000 to 5000|
+||materials used should not have sharp edges|
