@@ -16,7 +16,7 @@
 |Do you want to use it for household purpose?|No, only for commercial purpose|:heavy_check_mark:|||
 |What is the dimensions of the machine?|Dimensions of around 25" x 25"|:heavy_check_mark:|||
 |Should the machine be automated or manual?|Semi-automated|||:heavy_check_mark:|
-|How much does a machine should weigh?|Around 5 kg||:heavy_check_mark:||
+|How much does a machine should weigh?|||:heavy_check_mark:||
 |How many papers should the machine cut at once?|50-100|:heavy_check_mark:|||
 |Should the machine work on backup power or direct power?|Both|:heavy_check_mark:|||
 |Do you want the machine to be portable or static?|Static|:heavy_check_mark:|||
@@ -58,7 +58,7 @@ _Based on the information gathered through interactions with clients, survey and
 3. The machine should be made up of soft materials without any sharp edges.
 
 **Problem definition version 1.2**  
-`Design a paper cutting machine that does not exceeds 5 kg of weight and should cost less than Rs.5000. The machine should be made up of soft materials and must not hold any sharp edges.`
+`Design a paper cutting machine that does not weigh much and should cost less than Rs.5000. The machine should be made up of soft materials and must not hold any sharp edges.`
 
 ## 1.3 List of design Functions
 
