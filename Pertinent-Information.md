@@ -117,14 +117,14 @@ Table 2.
 
 |Sl.No|Components list|cost|
 |:----|---------------|----|
-|1.|Geneva wheel||
-|2.|Sprocket||
-|3.|Roller chain||
-|4.|Blade||
-|5.|Paper roller shaft||
-|6.|Motor||
-|7.|Power supply||
-||TOTAL||
+|1.|Geneva wheel|1500|
+|2.|Sprocket|600|
+|3.|Roller chain|500|
+|4.|Blade|30|
+|5.|Paper roller shaft|500|
+|6.|Motor|400|
+|7.|Power supply|-|
+||TOTAL|3530|
 
 ### Related links :
 [1] https://www.binding101.com/resource-center/kinds-of-paper-cutters
