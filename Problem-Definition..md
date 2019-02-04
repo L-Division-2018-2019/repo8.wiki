@@ -20,6 +20,8 @@
 |How many papers should the machine cut at once?|50-100|:heavy_check_mark:|||
 |Should the machine work on backup power or direct power?|Both|:heavy_check_mark:|||
 |Do you want the machine to be portable or static?|Static|:heavy_check_mark:|||
+|What should a machine do other than cutting papers?|Cut with Design|||:heavy_check_mark:|
+|Should the machine punch papers at the same time?|Yes|||:heavy_check_mark:|
 
 ## Basic research and Literature survey : 
 |Observations and from Lit.survey|Requirements|
