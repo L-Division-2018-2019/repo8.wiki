@@ -43,7 +43,7 @@ PAIR WISE-COMPARISON CHART (PCC)
 
 * Machine must be made safe.(no sharp edges)
 * Machine must be affordable.(Less initial cost, low maintenance)
-* Machine should be use friendly.(easy to use)
+* Machine should be easy to use.
 * Machine should consume less time.
 
 _Based on the information gathered through interactions with clients, survey and completing the above phases, the problem definition is formulated as_
