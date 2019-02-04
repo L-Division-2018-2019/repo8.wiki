@@ -69,4 +69,4 @@ _Based on the information gathered through interactions with clients, survey and
 3. The machine cuts the paper according to the design given.
 
 **Problem Definition version 1.3**   
-`Design a paper cutting machine that creates design with the cut and has the ability to adjust with size of the paper and can also punch holes on the paper.`
+`Design a semi-automated paper cutting machine that creates design with the cut and has the ability to adjust with size of the paper and can also punch holes on the paper.`
