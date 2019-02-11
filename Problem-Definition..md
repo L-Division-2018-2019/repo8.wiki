@@ -60,7 +60,7 @@ _Based on the information gathered through interactions with clients, survey and
 3. The machine should be made up of soft materials without any sharp edges.
 
 **Problem definition version 1.2**  
-`Design a paper cutting machine that does not weigh much and should cost less than Rs.5000. The machine should be made up of soft materials and must not hold any sharp edges.`
+`Design a paper cutting machine which is safe to use,must be affordable and user-friendly it should also cut more papers in less time , does not weigh much and should cost less than Rs.5000. The machine should not hold any sharp edges.`
 
 ## 1.3 List of design Functions
 
@@ -69,4 +69,4 @@ _Based on the information gathered through interactions with clients, survey and
 3. The machine cuts the paper according to the design given.
 
 **Problem Definition version 1.3**   
-`Design a semi-automated paper cutting machine that creates design with the cut and has the ability to adjust with size of the paper and can also punch holes on the paper.`
+`Design a semi-automated paper cutting machine which is safe to use,must be affordable and user-friendly it should also cut more papers in less time,does not weight much and should cost less than RS.5000.  that should not contain sharp edges the machine should be  that creates design with the cut and has the ability to adjust with size of the paper and can also punch holes on the paper.`
