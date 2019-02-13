@@ -29,3 +29,12 @@ Cutting the paper
 |4.||Move the cutting device according to the layout|
 |5.||Cut accordingly|
 
+Indicate after the completion
+
+|Steps|User interaction|System behaviour|
+|:----|----------------|----------------|
+|1.||Place the cutting device at default position|
+|2.||Notify the user after completion|
+|3.|Collect the cut papers||
+
+FUNCTIONAL TREE
