@@ -1,0 +1,31 @@
+# Paper bag making machine
+## Black box representation
+![123](https://user-images.githubusercontent.com/46965295/52697600-c3059180-2f97-11e9-947e-56f80623fc3d.jpg)
+
+list of main functions of system
+
+1. Collecting the input (paper) from the user.
+2. Accepting the design layout.
+3. Cutting the paper according to the layout.
+4. Indicating after completion.
+
+User interaction system behaviour
+
+Collecting input
+
+|Steps|User interaction|System behaviour|
+|:----|----------------|----------------|
+|1.|Load paper|Accept paper|
+|2.|Set dimensions|Set accordingly|
+|3.|Input layout|Accept layout|
+
+Cutting the paper
+
+|Steps|User interaction|System behaviour|
+|:----|----------------|----------------|
+|1.||Accept layout|
+|2.||Process the layout|
+|3.||Place cutting device at initial position|
+|4.||Move the cutting device according to the layout|
+|5.||Cut accordingly|
+
