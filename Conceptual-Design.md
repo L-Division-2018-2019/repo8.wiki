@@ -66,3 +66,4 @@ Alternative means of achieving the functions
 |2|Movement|Paper base|Cutting device|Both||
 |3|Cutting device|Razor blade|Laser module|Rotary cutter||
 |4|Punching|Sharp nail|Drill|||
+|5|Indication|LED|Beep sound|Blinking light||
