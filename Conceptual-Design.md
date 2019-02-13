@@ -50,9 +50,9 @@
 
 ## FUNCTIONAL TREE
 
+![tree](https://user-images.githubusercontent.com/46985156/52722343-61621900-2fd1-11e9-90ad-b3a15c222e2b.jpg)
 
-
-Morphological chart
+## Morphological chart
 
 Alternative means of achieving the functions
 
