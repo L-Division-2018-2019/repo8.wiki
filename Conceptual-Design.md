@@ -1,8 +1,9 @@
 # Paper bag making machine
 ## Black box representation
-![123](https://user-images.githubusercontent.com/46965295/52697600-c3059180-2f97-11e9-947e-56f80623fc3d.jpg)
+![456](https://user-images.githubusercontent.com/46985156/52722158-134d1580-2fd1-11e9-9c9f-21741b719aa4.jpg)
 
-list of main functions of system
+
+## List of main functions of system
 
 1. Collecting the input (paper) from the user.
 2. Accepting the design layout.
@@ -10,9 +11,9 @@ list of main functions of system
 4. Punching holes on the paper.
 4. Indicating after completion.
 
-User interaction system behaviour
+## User interaction system behaviour
 
-Collecting input
+### Collecting input
 
 |Steps|User interaction|System behaviour|
 |:----|----------------|----------------|
@@ -20,7 +21,7 @@ Collecting input
 |2.|Set dimensions|Set accordingly|
 |3.|Input layout|Accept layout|
 
-Cutting the paper
+### Cutting the paper
 
 |Steps|User interaction|System behaviour|
 |:----|----------------|----------------|
@@ -30,7 +31,7 @@ Cutting the paper
 |4.||Move the cutting device according to the layout|
 |5.||Cut accordingly|
 
-Punching the paper
+### Punching the paper
 
 |Steps|User interaction|System behaviour|
 |:----|----------------|----------------|
@@ -39,7 +40,7 @@ Punching the paper
 |3.||Place punching device at initial position|
 |4.||Punch the paper|
 
-Indicate after the completion
+### Indicate after the completion
 
 |Steps|User interaction|System behaviour|
 |:----|----------------|----------------|
@@ -47,7 +48,9 @@ Indicate after the completion
 |2.||Notify the user after completion|
 |3.|Collect the cut papers||
 
-FUNCTIONAL TREE
+## FUNCTIONAL TREE
+
+
 
 Morphological chart
 
