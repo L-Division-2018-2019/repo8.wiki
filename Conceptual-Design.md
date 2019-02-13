@@ -48,3 +48,4 @@ Indicate after the completion
 |3.|Collect the cut papers||
 
 FUNCTIONAL TREE
+
