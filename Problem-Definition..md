@@ -1,7 +1,7 @@
 # Case Study
-**1. Need Statement : "Paper cutting machine"**
+**1. Need Statement : "Paper bag making machine"**
 
-**2. Designers : Ajay B, Rajeshwari, Raghavendra B, Akhilesh Vardhman**
+**2. Designers : Ajay B, Akhilesh Vardhman, Rajeshwari, Raghavendra B**
 
 **3. Client : KLE Tech.**
 
@@ -9,18 +9,18 @@
 
 |Questions|Answer|O|C|F|
 |:--------|------|-|-|-|
-|What is the typical use of the machine?|It should be able to cut the papers|:heavy_check_mark:|||
+|What is the typical use of the machine?|The machine cuts the paper in a  particular layout so as to make a paper bag|:heavy_check_mark:|||
 |What type of materials are used?|Soft type materials||:heavy_check_mark:||
 |What safety considerations do you have?|Machine should not have sharp edges|:heavy_check_mark:|||
 |What is your budget?|Rs.4000||:heavy_check_mark:||
-|Do you want to use it for household purpose?|No, only for commercial purpose|:heavy_check_mark:|||
+|Do you want to use it for household purpose?|Yes, both household and commercial purposes|:heavy_check_mark:|||
 |What is the dimensions of the machine?|Dimensions of around 25" x 25"|:heavy_check_mark:|||
 |Should the machine be automated or manual?|Semi-automated|||:heavy_check_mark:|
-|How much does a machine should weigh?|||:heavy_check_mark:||
-|How many papers should the machine cut at once?|50-100|:heavy_check_mark:|||
+|How much does a machine should weigh?|The machine should not weigh more than 20 kgs||:heavy_check_mark:||
+|How many papers should the machine cut at once?|25-50|:heavy_check_mark:|||
 |Should the machine work on backup power or direct power?|Both|:heavy_check_mark:|||
-|Do you want the machine to be portable or static?|Static|:heavy_check_mark:|||
-|What should a machine do other than cutting papers?|Cut with Design|||:heavy_check_mark:|
+|Do you want the machine to be portable or static?|Portable|:heavy_check_mark:|||
+|What should a machine do other than cutting papers?|Machine should punch the holes|||:heavy_check_mark:|
 |Should the machine punch papers at the same time?|Yes|||:heavy_check_mark:|
 
 ## Basic research and Literature survey : 
