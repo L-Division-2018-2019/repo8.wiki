@@ -48,9 +48,13 @@
 |2.||Notify the user after completion|
 |3.|Collect the cut papers||
 
-## FUNCTIONAL TREE
+## Functional tree
 
-![tree](https://user-images.githubusercontent.com/46985156/52722343-61621900-2fd1-11e9-90ad-b3a15c222e2b.jpg)
+
+
+## Glass Box Representation
+
+
 
 ## Morphological chart
 
