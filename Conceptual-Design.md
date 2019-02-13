@@ -56,6 +56,6 @@ Alternative means of achieving the functions
 |Sl.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |:----|---------|------|------|------|------|
 |1|Input Source|AC supply|DC battery|||
-|2|Movement|Paper base|Cutting device|||
-|3|Cutting device|Razor blade|Laser module|||
+|2|Movement|Paper base|Cutting device|Both||
+|3|Cutting device|Razor blade|Laser module|Rotary cutter||
 |4|Punching|Sharp nail|Drill|||
