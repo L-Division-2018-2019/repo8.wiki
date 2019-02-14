@@ -50,7 +50,7 @@
 
 ## Functional tree
 
-
+![tree 2](https://user-images.githubusercontent.com/46965295/52759254-34455300-3031-11e9-8374-0c3685da4fac.jpg)
 
 ## Glass Box Representation
 
