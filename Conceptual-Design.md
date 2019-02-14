@@ -25,11 +25,10 @@
 
 |Steps|User interaction|System behaviour|
 |:----|----------------|----------------|
-|1.||Accept layout|
-|2.||Process the layout|
-|3.||Place cutting device at initial position|
-|4.||Move the cutting device according to the layout|
-|5.||Cut accordingly|
+|1.||Process the layout|
+|2.||Place cutting device at initial position|
+|3.||Move the cutting device according to the layout|
+|4.||Cut accordingly|
 
 ### Punching the paper
 
