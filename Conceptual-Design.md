@@ -61,7 +61,8 @@ Alternative means of achieving the functions
 
 |Sl.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |:----|---------|------|------|------|------|
-|1|Input Source|AC supply|DC battery|||
+|1|Input Source|![ac](https://user-images.githubusercontent.com/46965295/52763624-89d62b80-3042-11e9-8290-4476393c97b2.png)
+|DC battery|||
 |2|Movement|Paper base|Cutting device|||
 |3|Cutting device|Razor blade|Laser module|Rotary cutter||
 |4|Punching|Sharp nail|Drill|||
