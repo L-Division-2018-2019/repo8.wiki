@@ -65,10 +65,11 @@ _Based on the information gathered through interactions with clients, survey and
 
 ## 1.3 List of design Functions
 
-1. The machine adjusts according to the size the of the paper.
-2. The machine has the ability to punch holes on the paper.
+1. Accept the design layout provided.
+2. Adjust the ruler according to the size the of the paper.
 3. The machine cuts the paper according to the design layout.
-4. The machine indicates after it is done.
+4. The machine has the ability to punch holes on the paper.
+5. The machine indicates after it is done.
 
 **Problem Definition version 1.3**   
 `Design a semi-automated paper cutting machine which is safe to use,must be affordable and user-friendly it should also cut more papers with accuracy and precision in less time, does not weight more than 20 kgs and should cost less than RS.5000. It should adjust to the size of the paper and cut according to the layout provided. The machine should also punch holes on the paper and indicate after its done.`
