@@ -62,8 +62,10 @@ Alternative means of achieving the functions
 |Sl.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |:----|---------|------|------|------|------|
 |1|Input Source|![ac](https://user-images.githubusercontent.com/46965295/52763624-89d62b80-3042-11e9-8290-4476393c97b2.png)
-|DC battery|||
+|![dc](https://user-images.githubusercontent.com/46965295/52763703-d91c5c00-3042-11e9-9b7a-1b5ae92cedf9.png)|||
 |2|Movement|Paper base|Cutting device|||
 |3|Cutting device|Razor blade|Laser module|Rotary cutter||
 |4|Punching|Sharp nail|Drill|||
-|5|Indication|LED|Beep sound|||
+|5|Indication|![download](https://user-images.githubusercontent.com/46965295/52763783-2ac4e680-3043-11e9-9986-7ee6baaee647.png)
+|
+![beep](https://user-images.githubusercontent.com/46965295/52763727-ff41fc00-3042-11e9-84ea-831a42c879ec.png)|||
