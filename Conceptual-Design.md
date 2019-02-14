@@ -54,7 +54,7 @@
 
 ## Glass Box Representation
 
-![presentation1](https://user-images.githubusercontent.com/46985156/52732539-7bf2bd00-2fe6-11e9-8665-42b3a2142dab.jpg)
+![gbr](https://user-images.githubusercontent.com/46965295/52763010-0582a900-3040-11e9-9cc4-007a5405edfc.jpg)
 
 ## Morphological chart
 
