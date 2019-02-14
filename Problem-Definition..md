@@ -12,7 +12,7 @@
 |What is the typical use of the machine?|The machine cuts the paper in a  particular layout so as to make a paper bag|:heavy_check_mark:|||
 |What type of materials are used?|Soft type materials||:heavy_check_mark:||
 |What safety considerations do you have?|Machine should not have sharp edges|:heavy_check_mark:|||
-|What is your budget?|Rs.4000||:heavy_check_mark:||
+|What is your budget?|Rs.5000||:heavy_check_mark:||
 |Do you want to use it for household purpose?|Yes, both household and commercial purposes|:heavy_check_mark:|||
 |What is the dimensions of the machine?|Dimensions of around 25" x 25"|:heavy_check_mark:|||
 |Should the machine be automated or manual?|Semi-automated|||:heavy_check_mark:|
