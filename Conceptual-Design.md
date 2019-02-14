@@ -18,7 +18,7 @@
 |Steps|User interaction|System behaviour|
 |:----|----------------|----------------|
 |1.|Load paper|Accept paper|
-|2.|Set dimensions|Set accordingly|
+|2.|Set dimensions and ruler|Set accordingly|
 |3.|Input layout|Accept layout|
 
 ### Cutting the paper
