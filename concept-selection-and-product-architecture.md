@@ -81,7 +81,8 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 
 |Sl. No.|SUB SYSTEM NAME|
 -|-
-|1||
-|2||
-|3|Sorting|
-|4|Dispensing|
+|1|sense of paper|
+|2|accept the design|
+|3|moment of paper|
+|4|cut of paper|
+|5|punch the paper
