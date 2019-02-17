@@ -51,7 +51,7 @@ spatial interaction|--|--|--|--
 
 
 
- '/0'|Sub-system 5|\0|\0|\0
+ '/0'|Sub-system 5|-|-|-
 -|-|-|-|-
  | |Sub-System 1|sub-System 2|Sub-system 3|Sub-system 4
 energy interaction|--|--|--|--
