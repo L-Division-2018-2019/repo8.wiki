@@ -81,7 +81,7 @@ IDENTIFIED LIST OF SUBSYSTEMS :
 
 |Sl. No.|SUB SYSTEM NAME|
 -|-
-|1|User Interface|
-|2|Storing|
+|1||
+|2||
 |3|Sorting|
 |4|Dispensing|
