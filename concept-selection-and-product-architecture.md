@@ -66,27 +66,50 @@ The best concept selected is Design Idea 2 :-
 
 ## System Interaction Detail Table:
 
-| | Sub system 1 | | |
--|-|-|-
-| | Sub system 2 | Sub system 3 |Sub system 4 |
-| Energy interaction | No | No | No |
-| Data interaction | Yes | No | Yes |
-| Material interaction | yes | No | yes |
-|Spatial interaction | yes | no | yes | 
+ -|Sub-system 1|-|-|-
+-|-|-|-|-
+-|Sub-System 2|Sub-System 3|sub-System 4|Sub-system 5
+energy interaction|--|--|--
+data interaction|sense the paper|--|--|--
+material interaction|--|cut the paper|--
+spatial interaction|--|--|--
+
+ 
+
+ -|Sub-system 2|-|-|-
+-|-|-|-|-
+-|Sub-System 1|Sub-System 3|sub-System 4|Sub-system 5
+energy interaction|--|--|--|--
+data interaction|sense the paper|user design|--|--
+material interaction|--|--|--|--
+spatial interaction|--|--|--|--
+
+-|Sub-system 3|-|-|-
+-|-|-|-|-
+-|Sub-System 1|Sub-System 2|sub-System 4|Sub-system 5
+energy interaction|--|--|--|--
+data interaction|--|user design|--|--
+material interaction|cut the paper|--|punch the paper|--
+spatial interaction|--|--|--|--
 
 
-| | Sub system 2 | | |
--|-|-|-
-| | Sub system 1 | Sub system 3 | Sub system 4 |
-| Energy interaction | | | |
-| Data interaction | | |
-| Material interaction | | | |
-| Spatial interaction | | | | 
 
 
 
+ '/0'|Sub-system 4|\0|\0|\0
+-|-|-|-|-
+ | |Sub-System 1|sub-System 2|Sub-system 3|Sub-system 5
+energy interaction|--|--|--|--
+data interaction|--|user design|--|--
+material interaction|--|--|punch the paper|cut the punched paper
+spatial interaction|--|--|--|--
 
-| | Sub system 3 | | |
--|-|-|-
-| | Sub system 1| Sub system 2 | Sub system 3
 
+
+ '/0'|Sub-system 5|-|-|-
+-|-|-|-|-
+ | |Sub-System 1|sub-System 2|Sub-system 3|Sub-system 4
+energy interaction|--|--|--|--
+data interaction|--|--|--|--
+material interaction|--|--|--|cut the punched paper
+spatial interaction|--|--|--|--
