@@ -54,6 +54,16 @@ The best concept selected is Design Idea 2 :-
 ## Clustering of sub-functions in Glass Box Representation
 ![](https://user-images.githubusercontent.com/46965295/52763010-0582a900-3040-11e9-9cc4-007a5405edfc.jpg)
 
+## Identified list of sub-systems :
+
+|Sl. No.|SUB SYSTEM NAME|
+-|-
+|1|sense of paper|
+|2|accept the design|
+|3|moment of paper|
+|4|cut of paper|
+|5|punch the paper
+
 ## System Interaction Detail Table:
 
 | | Sub system 1 | | |
@@ -80,12 +90,3 @@ The best concept selected is Design Idea 2 :-
 -|-|-|-
 | | Sub system 1| Sub system 2 | Sub system 3
 
-IDENTIFIED LIST OF SUBSYSTEMS :
-
-|Sl. No.|SUB SYSTEM NAME|
--|-
-|1|sense of paper|
-|2|accept the design|
-|3|moment of paper|
-|4|cut of paper|
-|5|punch the paper
