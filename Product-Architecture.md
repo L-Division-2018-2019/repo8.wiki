@@ -1,4 +1,4 @@
-## Glass Box Representation
+## Clustering of sub-functions in Glass Box Representation
 ![](https://user-images.githubusercontent.com/46965295/52763010-0582a900-3040-11e9-9cc4-007a5405edfc.jpg)
 
 Sl.no|Sub-System Name| 
