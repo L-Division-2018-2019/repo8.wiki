@@ -51,6 +51,9 @@
 The best concept selected is Design Idea 2 :- 
                                             It consumes less power for the completion of the process . The components used for this are not expensive and we use less components to build it.The maintenance is also easier compared to the other ideas . Also it is productive compared to others . It is also feasible.
 
+## Clustering of sub-functions in Glass Box Representation
+![](https://user-images.githubusercontent.com/46965295/52763010-0582a900-3040-11e9-9cc4-007a5405edfc.jpg)
+
 ## System Interaction Detail Table:
 
 | | Sub system 1 | | |
