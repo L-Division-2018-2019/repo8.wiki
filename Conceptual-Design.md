@@ -7,9 +7,9 @@
 
 1. Collecting the input (paper) from the user.
 2. Accepting the design layout.
-3. Cutting the paper according to the layout.
-4. Punching holes on the paper.
-4. Indicating after completion.
+3. Plotting the design provided.
+4. Cutting the paper according to the layout.
+5. Indicating after completion.
 
 ## User interaction system behaviour
 
@@ -18,7 +18,7 @@
 |Steps|User interaction|System behaviour|
 |:----|----------------|----------------|
 |1.|Load paper|Accept paper|
-|2.|Set dimensions and ruler|Set accordingly|
+|2.|Plotting the design|Set accordingly|
 |3.|Input layout|Accept layout|
 
 ### Cutting the paper
@@ -29,15 +29,6 @@
 |2.||Place cutting device at initial position|
 |3.||Move the cutting device according to the layout|
 |4.||Cut accordingly|
-
-### Punching the paper
-
-|Steps|User interaction|System behaviour|
-|:----|----------------|----------------|
-|1.||Accept layout|
-|2.||Process the layout|
-|3.||Place punching device at initial position|
-|4.||Punch the paper|
 
 ### Indicate after the completion
 
