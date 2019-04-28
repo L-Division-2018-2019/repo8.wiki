@@ -1,5 +1,5 @@
 # Case Study
-**1. Need Statement : "Paper bag making machine"**
+**1. Need Statement : "Paper cutting machine"**
 
 **2. Designers : Ajay B, Akhilesh Vardhman, Rajeshwari, Raghavendra B**
 
@@ -9,7 +9,7 @@
 
 |Questions|Answer|O|C|F|
 |:--------|------|-|-|-|
-|What is the typical use of the machine?|The machine cuts the paper in a  particular layout so as to make a paper bag|:heavy_check_mark:|||
+|What is the typical use of the machine?|The machine cuts the paper in a  particular layout so as to make a required design|:heavy_check_mark:|||
 |What type of materials are used?|Soft type materials||:heavy_check_mark:||
 |What safety considerations do you have?|Machine should not have sharp edges|:heavy_check_mark:|||
 |What is your budget?|Rs.5000||:heavy_check_mark:||
@@ -17,11 +17,10 @@
 |What is the dimensions of the machine?|Dimensions of around 25" x 25"|:heavy_check_mark:|||
 |Should the machine be automated or manual?|Semi-automated|||:heavy_check_mark:|
 |How much does a machine should weigh?|The machine should not weigh more than 20 kgs||:heavy_check_mark:||
-|How many papers should the machine cut at once?|25-50|:heavy_check_mark:|||
-|Should the machine work on backup power or direct power?|Both|:heavy_check_mark:|||
-|Do you want the machine to be portable or static?|Portable|:heavy_check_mark:|||
-|What should a machine do other than cutting papers?|Machine should punch the holes|||:heavy_check_mark:|
-|Should the machine punch papers at the same time?|Yes|||:heavy_check_mark:|
+|How many papers should the machine cut at once?|10-15|:heavy_check_mark:|||
+|Should the machine work on backup power or direct power?|AC Power|:heavy_check_mark:|||
+|Do you want the machine to be portable or static?|Portable with switch plug|:heavy_check_mark:|||
+|What should a machine do other than cutting papers?|Machine should plot the design|||:heavy_check_mark:|
 
 ## Basic research and Literature survey : 
 |Observations and from Lit.survey|Requirements|
@@ -58,7 +57,7 @@ _Based on the information gathered through interactions with clients, survey and
 
 1. Weight of the machine should not exceed 20 kgs.
 2. It should cost less than Rs.5000
-3. The machine should be able to cut A3 size papers for making paper bag.
+3. The machine should be able to cut A3 size papers for the given design.
 
 **Problem definition version 1.2**  
 `Design a paper cutting machine which is safe to use,must be affordable and user-friendly it should also cut more papers with accuracy and precision in less time , does not weigh more than 20 kgs and should cost less than Rs.5000. The machine should be able to hold A3 size papers.`
@@ -66,10 +65,9 @@ _Based on the information gathered through interactions with clients, survey and
 ## 1.3 List of design Functions
 
 1. Accept the design layout provided.
-2. Adjust the ruler according to the size the of the paper.
-3. The machine cuts the paper according to the design layout.
-4. The machine has the ability to punch holes on the paper.
+2. The machine plots the design on the paper according to the design layout.
+3. The machine cuts according to the design plotted.
 5. The machine indicates after it is done.
 
 **Problem Definition version 1.3**   
-`Design a semi-automated paper cutting machine which is safe to use,must be affordable and user-friendly it should also cut more papers with accuracy and precision in less time, does not weight more than 20 kgs and should cost less than RS.5000. It should adjust to the size of the paper and cut according to the layout provided. The machine should also punch holes on the paper and indicate after its done.`
+`Design a semi-automated paper cutting machine which is safe to use,must be affordable and user-friendly it should also cut more papers with accuracy and precision in less time, does not weight more than 20 kgs and should cost less than RS.5000. It should adjust to the size of the paper and cut according to the layout provided. The machine should indicate after it is done.
