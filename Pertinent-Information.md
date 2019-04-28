@@ -1,5 +1,5 @@
 # _Gathering pertinent information_.
-# PAPER BAG MAKING MACHINE
+# PAPER CUTTING MACHINE
 ### Need Statement :
 A startup industry in KLE Tech park is interested in showcasing a miniature version of their new sheet metal punching / cutting machine. The miniature machine will cut paper instead of sheet  metal to show the working of the machine.
 ### Introduction :
