@@ -58,11 +58,10 @@ The best concept selected is Design Idea 2 :-
 
 |Sl. No.|SUB SYSTEM NAME|
 -|-
-|1|sense of paper|
-|2|accept the design|
-|3|moment of paper|
+|1|Input of paper|
+|2|Accept the design|
+|3|Movement of the axial Component|
 |4|cut of paper|
-|5|punch the paper
 
 ## System Interaction Detail Table:
 
@@ -70,7 +69,7 @@ The best concept selected is Design Idea 2 :-
 -|-|-|-|-
 -|Sub-System 2|Sub-System 3|sub-System 4|Sub-system 5
 energy interaction|--|--|--
-data interaction|sense the paper|--|--|--
+data interaction|Accept the paper|--|--|--
 material interaction|--|cut the paper|--
 spatial interaction|--|--|--
 
@@ -80,7 +79,7 @@ spatial interaction|--|--|--
 -|-|-|-|-
 -|Sub-System 1|Sub-System 3|sub-System 4|Sub-system 5
 energy interaction|--|--|--|--
-data interaction|sense the paper|user design|--|--
+data interaction|Accept the paper|user design|--|--
 material interaction|--|--|--|--
 spatial interaction|--|--|--|--
 
@@ -89,7 +88,7 @@ spatial interaction|--|--|--|--
 -|Sub-System 1|Sub-System 2|sub-System 4|Sub-system 5
 energy interaction|--|--|--|--
 data interaction|--|user design|--|--
-material interaction|cut the paper|--|punch the paper|--
+material interaction|cut the paper|--|--
 spatial interaction|--|--|--|--
 
 
@@ -101,7 +100,7 @@ spatial interaction|--|--|--|--
  | |Sub-System 1|sub-System 2|Sub-system 3|Sub-system 5
 energy interaction|--|--|--|--
 data interaction|--|user design|--|--
-material interaction|--|--|punch the paper|cut the punched paper
+material interaction|--|--||
 spatial interaction|--|--|--|--
 
 
@@ -111,5 +110,5 @@ spatial interaction|--|--|--|--
  | |Sub-System 1|sub-System 2|Sub-system 3|Sub-system 4
 energy interaction|--|--|--|--
 data interaction|--|--|--|--
-material interaction|--|--|--|cut the punched paper
+material interaction|--|--|--|
 spatial interaction|--|--|--|--
