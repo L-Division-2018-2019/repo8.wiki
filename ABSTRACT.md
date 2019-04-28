@@ -1,0 +1,4 @@
+# Paper Cutting Machine
+The aim of the project is to manufacture the designed cutting by using CNC machine. The profile designed is needed to write a CNC program based on designs, the design mode of program is selected because the programming is too easy even for complicated shapes.
+CNC’s had made revolutionary changes with in the manufacturing sector in before days
+achieving productivity up to the desired level was not possibilities due to lots of drawbacks like complication of shapes and sizes, lack of skilled labors ,lots of wastages and scraps due to unexpected mistakes and low quality levels and accuracy. By using CNC this all draw  backs can be overcome and this was our small contribution to show the performance of CNC.
