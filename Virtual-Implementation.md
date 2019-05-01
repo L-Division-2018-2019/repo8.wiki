@@ -25,3 +25,5 @@
 # SUBSYSTEM 3
 ## DRAG KNIFE
 ### CIRCUIT DAIGRAM
+
+![Screenshot (9)](https://user-images.githubusercontent.com/46965295/57009111-438c7380-6c12-11e9-8ec9-5a7b7e9d55eb.png)
