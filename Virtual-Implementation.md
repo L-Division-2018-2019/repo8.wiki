@@ -8,9 +8,18 @@
 ## MOVEMENT IN X AXIS
 ### CIRCUIT DAIGRAM
 
+
+![Screenshot (10)](https://user-images.githubusercontent.com/46965295/57009055-f6100680-6c11-11e9-853e-8b77b139a69b.png)
+
+
+
 # SUBSYSTEM 2
 ## MOVEMENT IN Y AXIS
 ### CIRCUIT DAIGRAM
+
+
+![Screenshot (10)](https://user-images.githubusercontent.com/46965295/57009055-f6100680-6c11-11e9-853e-8b77b139a69b.png)
+
 
 
 # SUBSYSTEM 3
