@@ -5,4 +5,14 @@
 ![Screenshot (5)](https://user-images.githubusercontent.com/46965295/56885329-d51ca980-6a89-11e9-8791-ce4916aebe63.png)
 
 # SUBSYSTEM 1
-## 
+## MOVEMENT IN X AXIS
+### CIRCUIT DAIGRAM
+
+# SUBSYSTEM 2
+## MOVEMENT IN Y AXIS
+### CIRCUIT DAIGRAM
+
+
+# SUBSYSTEM 3
+## DRAG KNIFE
+### CIRCUIT DAIGRAM
