@@ -12,6 +12,8 @@ CUTTING THE PAPER IN X-DIRECTION
 	[for the movement in x-axis we used belt mechanism which is run by dc motor at one end and pully at the other end.
 	The belt sholud pass through the holder which is responsible the movement.] 
 
+https://user-images.githubusercontent.com/46986601/57205218-a4cd9180-6fda-11e9-91b6-342397021ae5.jpg
+
 
    IN FIRST STEP WE MADE THE HOLDER MOVE ALONG X-DIRECTION.
 
